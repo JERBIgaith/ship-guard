@@ -1,0 +1,18 @@
+{
+  "name": "ship-guard",
+  "displayName": "Ship Guard",
+  "version": "0.1.0",
+  "description": "Checks an app for common launch-day dangers, explains them in plain words, and warns before a secret key is committed.",
+  "author": {
+    "name": "JERBIgaith"
+  },
+  "keywords": [
+    "security",
+    "secrets",
+    "deploy",
+    "review",
+    "hooks"
+  ],
+  "repository": "https://github.com/JERBIgaith/ship-guard",
+  "homepage": "https://github.com/JERBIgaith/ship-guard"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "ship-guard",
+  "description": "Checks an app for common launch-day dangers, explains them in plain words, and warns before a secret key is committed.",
+  "owner": {
+    "name": "JERBIgaith"
+  },
+  "plugins": [
+    {
+      "name": "ship-guard",
+      "source": "./",
+      "description": "Checks an app for common launch-day dangers, explains them in plain words, and warns before a secret key is committed."
+    }
+  ]
+}
