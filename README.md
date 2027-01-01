@@ -32,3 +32,7 @@ Then start a new session.
 ```
 node --test
 ```
+
+## License
+
+[MIT](LICENSE)

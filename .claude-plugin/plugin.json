@@ -1,7 +1,7 @@
 {
   "name": "ship-guard",
   "displayName": "Ship Guard",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Checks an app for common launch-day dangers, explains them in plain words, and warns before a secret key is committed.",
   "author": {
     "name": "JERBIgaith"
@@ -14,5 +14,6 @@
     "hooks"
   ],
   "repository": "https://github.com/JERBIgaith/ship-guard",
-  "homepage": "https://github.com/JERBIgaith/ship-guard"
+  "homepage": "https://github.com/JERBIgaith/ship-guard",
+  "license": "MIT"
 }
